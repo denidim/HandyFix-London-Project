@@ -3,44 +3,70 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>@ViewData["Title"] - HandyFixWeb</title>
+    <title>@ViewData["Title"] - HandyFix South London</title>
+    <meta name="description" content="Professional Plumber and Handyman services in South London. Fast response in Greenwich, Brixton, and Lewisham.">
+
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
-    <link rel="stylesheet" href="~/HandyFixWeb.styles.css" asp-append-version="true" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+        .bg-london-blue { background-color: #003366; } /* Тъмно синьо за доверие */
+        .btn-call { background-color: #ffcc00; color: #000; font-weight: bold; border-radius: 50px; }
+        .btn-call:hover { background-color: #e6b800; }
+    </style>
 </head>
 <body>
     <header>
         <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
-            <div class="container-fluid">
-                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">HandyFixWeb</a>
+            <div class="container">
+                <a class="navbar-brand fw-bold text-primary" asp-area="" asp-controller="Home" asp-action="Index">
+                    <span class="text-primary">Handy</span>Fix <small class="text-muted" style="font-size: 0.6em;">South London</small>
+                </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
                         aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
                     <ul class="navbar-nav flex-grow-1">
-                        <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
-                        </li>
+                        <li class="nav-item"><a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">Home</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark" href="#services">Services</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark" href="#contact">Contact</a></li>
                     </ul>
+                    <div class="d-flex shadow-sm">
+                        <a href="tel:+447000000000" class="btn btn-call px-4">📞 Call Now</a>
+                    </div>
                 </div>
             </div>
         </nav>
     </header>
-    <div class="container">
-        <main role="main" class="pb-3">
-            @RenderBody()
-        </main>
-    </div>
 
-    <footer class="border-top footer text-muted">
-        <div class="container">
-            &copy; 2026 - HandyFixWeb - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+    <main role="main">
+        @RenderBody()
+    </main>
+
+    <footer class="border-top footer text-muted bg-light py-4 mt-5">
+        <div class="container text-center">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>HandyFix South London</h5>
+                    <p>Reliable Plumbing & Handyman services.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Areas Covered</h5>
+                    <p>Greenwich, Brixton, Lewisham, Croydon</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Contact</h5>
+                    <p>Email: info@handyfixsl.co.uk</p>
+                </div>
+            </div>
+            <hr />
+            &copy; @DateTime.Now.Year - HandyFixWeb - Developed by DeniDimDevOps
         </div>
     </footer>
+
     <script src="~/lib/jquery/dist/jquery.min.js"></script>
     <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     <script src="~/js/site.js" asp-append-version="true"></script>
