@@ -1,75 +1,42 @@
 ﻿@{
-    ViewData["Title"] = "Emergency Plumber & Handyman South London";
+    ViewData["Title"] = "Professional Handyman Services in South London";
 }
 
-<div class="p-5 mb-4 bg-light rounded-3 shadow-sm" style="background: linear-gradient(rgba(0,51,102,0.8), rgba(0,51,102,0.8)), url('https://images.unsplash.com/photo-1581244276891-663f99066eb4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); background-size: cover; background-position: center; color: white;">
-    <div class="container-fluid py-5 text-center">
-        <h1 class="display-5 fw-bold text-warning">Need a Reliable Plumber in South London?</h1>
-        <p class="fs-4 italic">Professional Plumbing & Handyman Services. Fast, Reliable, and Local.</p>
-        <div class="d-grid gap-2 d-sm-flex justify-content-sm-center mt-4">
-            <a href="tel:+447000000000" class="btn btn-warning btn-lg px-4 gap-3 fw-bold">Emergency Call: 07xxx xxx xxx</a>
-            <a href="#contact" class="btn btn-outline-light btn-lg px-4">Get a Free Quote</a>
-        </div>
-    </div>
-</div>
-
-<div class="container px-4 py-5" id="services">
-    <h2 class="pb-2 border-bottom text-center">Our Services</h2>
-    <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
-        <div class="col d-flex align-items-start">
-            <div>
-                <h3 class="fw-bold mb-0 fs-4 text-primary">🚰 Emergency Plumbing</h3>
-                <p>Leaking pipes, burst radiators, and tap repairs. Available 24/7 for urgent calls in South London.</p>
+<section class="hero-section py-5 border-bottom bg-light">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h1 class="display-3 fw-bold text-dark">Reliable Repairs & Home Improvements</h1>
+                <p class="lead mb-4">Your local South London expert for plumbing, electrical, and general maintenance. Quality work you can trust.</p>
+                <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+                    <a href="#contact" class="btn btn-primary btn-lg px-4 me-md-2">Get a Free Quote</a>
+                    <a href="#services" class="btn btn-outline-secondary btn-lg px-4">Our Services</a>
+                </div>
             </div>
-        </div>
-        <div class="col d-flex align-items-start">
-            <div>
-                <h3 class="fw-bold mb-0 fs-4 text-primary">🔨 Handyman Tasks</h3>
-                <p>Furniture assembly, TV mounting, shelf installation, and general home maintenance.</p>
-            </div>
-        </div>
-        <div class="col d-flex align-items-start">
-            <div>
-                <h3 class="fw-bold mb-0 fs-4 text-primary">🛁 Bathroom Fitting</h3>
-                <p>Complete bathroom renovations or simple upgrades to your sinks and showers.</p>
+            <div class="col-lg-6 d-none d-lg-block">
+                <div class="bg-secondary text-white p-5 rounded-3 shadow-sm text-center">
+                    <span class="display-1 text-uppercase opacity-25">HandyFix</span>
+                </div>
             </div>
         </div>
     </div>
-</div>
+</section>
 
-<div class="bg-dark text-secondary px-4 py-5 text-center">
-    <div class="py-5">
-        <h2 class="display-5 fw-bold text-white italic">16 Years of Local Experience</h2>
-        <div class="col-lg-6 mx-auto">
-            <p class="fs-5 mb-4">Based in South London, we understand the local area and provide high-quality services with a personal touch. Fully insured and reliable.</p>
+<section class="trust-bar py-4 bg-white">
+    <div class="container text-center">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <i class="bi bi-patch-check-fill text-success fs-2"></i>
+                <h5 class="mt-2">Fully Insured</h5>
+            </div>
+            <div class="col-md-4">
+                <i class="bi bi-tools text-primary fs-2"></i>
+                <h5 class="mt-2">Local Expert</h5>
+            </div>
+            <div class="col-md-4">
+                <i class="bi bi-clock-history text-warning fs-2"></i>
+                <h5 class="mt-2">Fast Response</h5>
+            </div>
         </div>
     </div>
-</div>
-
-<div class="container px-4 py-5" id="contact">
-    <div class="row align-items-center g-lg-5 py-5">
-        <div class="col-lg-7 text-center text-lg-start">
-            <h2 class="display-4 fw-bold lh-1 mb-3">Book Your Service Today</h2>
-            <p class="col-lg-10 fs-4 text-muted">Leave your details and we will get back to you within 1 hour with a free, no-obligation quote.</p>
-        </div>
-        <div class="col-md-10 mx-auto col-lg-5">
-            <form class="p-4 p-md-5 border rounded-3 bg-light shadow">
-                <div class="form-floating mb-3">
-                    <input type="text" class="form-control" id="name" placeholder="Full Name">
-                    <label for="name">Your Name</label>
-                </div>
-                <div class="form-floating mb-3">
-                    <input type="tel" class="form-control" id="phone" placeholder="Phone Number">
-                    <label for="phone">Phone Number</label>
-                </div>
-                <div class="form-floating mb-3">
-                    <textarea class="form-control" id="message" style="height: 100px" placeholder="Describe the job"></textarea>
-                    <label for="message">What do you need help with?</label>
-                </div>
-                <button class="w-100 btn btn-lg btn-primary" type="button" onclick="alert('Thank you! This feature is coming on Saturday.')">Send Request</button>
-                <hr class="my-4">
-                <small class="text-muted">By clicking Send, you agree to be contacted for a quote.</small>
-            </form>
-        </div>
-    </div>
-</div>
+</section>
