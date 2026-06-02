@@ -1,38 +1,91 @@
 :root {
     --primary-color: #004aad;
     --accent-color: #ff914d;
-}
-
-.hero-section {
-    min-height: 70vh;
-    display: flex;
-    align-items: center;
-}
-
-.btn-primary {
-    background-color: var(--primary-color);
-    border-color: var(--primary-color);
-}
-
-html {
-  font-size: 14px;
-}
-
-@media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
-}
-
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
-}
-
-html {
-  position: relative;
-  min-height: 100%;
+    --london-blue: #003366;
+    --call-yellow: #ffcc00;
+    --success-green: #28a745;
 }
 
 body {
-  margin-bottom: 60px;
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 60px;
 }
+
+/* Hero Section Styles */
+.hero-gradient {
+    background: linear-gradient(rgba(0, 51, 102, 0.8), rgba(0, 51, 102, 0.8)), url('https://images.ctfassets.net/5kq8dse7hipf/5I2mdELDbwYexh7ioP6DW8/c580c6b1bb3f64a3032bfbc91299ab54/plumber-using-wrench.jpg?w=1024&fm=webp');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    transition: all 0.3s ease;
+}
+
+    .btn-primary:hover {
+        background-color: #003a8c;
+        transform: translateY(-2px);
+    }
+
+.btn-call {
+    background-color: var(--call-yellow);
+    color: #000;
+    font-weight: bold;
+    border-radius: 50px;
+    border: none;
+    transition: transform 0.2s;
+}
+
+    .btn-call:hover {
+        background-color: #e6b800;
+        transform: scale(1.05);
+    }
+
+.btn-quote {
+    background-color: #28a745;
+    color: white;
+    border-radius: 50px; 
+    padding: 12px 30px;
+    font-weight: 600;
+    border: none;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+    .btn-quote:hover {
+        background-color: #218838;
+        color: white;
+        transform: translateY(-3px) scale(1.02);
+        box-shadow: 0 10px 20px rgba(40, 167, 69, 0.3);
+    }
+
+
+/* Service Cards */
+#services-section {
+    background-color: #f8f9fa;
+}
+
+.service-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    background-color: #ffffff !important;
+    border: 1px solid rgba(0,0,0,0.05) !important;
+    border-radius: 15px;
+}
+
+    .service-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+    }
+
+    .service-card p {
+        color: #555;
+        line-height: 1.6;
+        font-size: 0.95rem;
+        margin-top: 10px;
+    }
